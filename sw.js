@@ -1,13 +1,13 @@
 /* Weekly cache name: bump this whenever MAP_VERSION changes
    (js/config.js, version.txt, and the ?v= params in index.html). */
-const CACHE_NAME = "al-events-2026-11-29-1";
+const CACHE_NAME = "al-events-2026-11-29-2";
 
 const PRECACHE = [
   "/",
   "/index.html",
-  "/css/styles.css?v=2026-11-29-1",
-  "/js/config.js?v=2026-11-29-1",
-  "/js/map.js?v=2026-11-29-1",
+  "/css/styles.css?v=2026-11-29-2",
+  "/js/config.js?v=2026-11-29-2",
+  "/js/map.js?v=2026-11-29-2",
   "/manifest.webmanifest",
   "/version.txt",
   "/data/events.geojson",
