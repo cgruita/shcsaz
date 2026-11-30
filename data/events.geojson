@@ -6,30 +6,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.375175,
-          33.65114
+          -112.228432,
+          33.66835
         ]
       },
       "properties": {
         "id": "e001",
-        "lat": 33.65114,
-        "lon": -112.375175,
-        "name": "Senior Connect Roundtable",
-        "category": "Networking",
-        "recurring": true,
-        "rsvp": false,
-        "date": "2026-11-24",
-        "date_label": "Tue, Nov 24",
-        "start_time": "10:00 AM",
-        "end_time": "",
-        "venue": "The Park at Surprise",
-        "address": "14630 W Parkwood Dr",
-        "city": "Surprise",
-        "description": "SHCSAZ Senior Connect On The Go Thanksgiving Edition roundtable, with Billet Health, for those serving seniors; last Tuesday of the month.",
-        "event_url": "",
-        "image_url": "images/senior-connect-surprise-2026-11-24.jpg",
+        "lat": 33.66835,
+        "lon": -112.228432,
+        "name": "Inspira Open House",
+        "category": "Open House",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-01",
+        "date_label": "Tue, Dec 01",
+        "start_time": "4:00 PM",
+        "end_time": "5:30 PM",
+        "venue": "Inspira Arrowhead by Cogir",
+        "address": "20240 N 78th Ave",
+        "city": "Glendale",
+        "description": "Old Fashioneds & Ornaments open house in the Lifestyle Center: handcrafted Old Fashioneds, make a diamond art ornament, tour the community and meet residents and team.",
+        "event_url": "https://www.facebook.com/events/3334661343588162/",
+        "image_url": "images/inspira-arrowhead-2026-12-01.jpg",
         "has_image": true,
-        "contact": "623-523-2984",
+        "contact": "623-235-6400",
         "weekday": "Tuesday",
         "color": "#DC2626"
       }
@@ -39,32 +39,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.708856,
-          33.450405
+          -112.261607,
+          33.605598
         ]
       },
       "properties": {
         "id": "e002",
-        "lat": 33.450405,
-        "lon": -111.708856,
-        "name": "Legacy House Appreciation",
+        "lat": 33.605598,
+        "lon": -112.261607,
+        "name": "Cogir Peoria Breakfast",
         "category": "Networking",
-        "recurring": false,
+        "recurring": true,
         "rsvp": false,
-        "date": "2026-11-24",
-        "date_label": "Tue, Nov 24",
-        "start_time": "2:00 PM",
-        "end_time": "4:00 PM",
-        "venue": "Legacy House of Mesa",
-        "address": "5625 E McKellips Rd",
-        "city": "Mesa",
-        "description": "Referral partner appreciation, Giving Thanks Giving Back; bring a holiday toy for Sunshine Acres Children's Home for a raffle ticket.",
-        "event_url": "",
-        "image_url": "images/legacy-house-mesa-2026-11-24.jpg",
-        "has_image": true,
-        "contact": "480-985-0300",
-        "weekday": "Tuesday",
-        "color": "#DC2626"
+        "date": "2026-12-02",
+        "date_label": "Wed, Dec 02",
+        "start_time": "8:00 AM",
+        "end_time": "10:00 AM",
+        "venue": "Cogir of Peoria",
+        "address": "13391 N 94th Dr",
+        "city": "Peoria",
+        "description": "First Wednesday networking breakfast.",
+        "event_url": "https://www.facebook.com/events/1141415498416357/",
+        "image_url": "",
+        "has_image": false,
+        "contact": "623-977-1431",
+        "weekday": "Wednesday",
+        "color": "#2563EB"
       }
     },
     {
@@ -80,20 +80,53 @@
         "id": "e003",
         "lat": 33.585778,
         "lon": -111.884012,
-        "name": "McKenna's Next Chapter",
+        "name": "Ranch Estates Wind Down",
         "category": "Networking",
-        "recurring": false,
+        "recurring": true,
         "rsvp": false,
-        "date": "2026-11-25",
-        "date_label": "Wed, Nov 25",
-        "start_time": "1:00 PM",
-        "end_time": "",
+        "date": "2026-12-02",
+        "date_label": "Wed, Dec 02",
+        "start_time": "3:00 PM",
+        "end_time": "5:00 PM",
         "venue": "The Ranch Estates at Scottsdale",
         "address": "9160 E Desert Cove Ave",
         "city": "Scottsdale",
-        "description": "From the Ranch to the Region celebration for McKenna in the dining room; cake and refreshments.",
+        "description": "Wind Down Wednesday at the community.",
         "event_url": "",
-        "image_url": "images/ranch-estates-scottsdale-2026-11-25.jpg",
+        "image_url": "",
+        "has_image": false,
+        "contact": "(480) 767-7646",
+        "weekday": "Wednesday",
+        "color": "#2563EB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.85984,
+          33.29814
+        ]
+      },
+      "properties": {
+        "id": "e004",
+        "lat": 33.29814,
+        "lon": -111.85984,
+        "name": "AZCOA East Valley Mixer",
+        "category": "Networking",
+        "recurring": true,
+        "rsvp": false,
+        "date": "2026-12-02",
+        "date_label": "Wed, Dec 02",
+        "start_time": "3:30 PM",
+        "end_time": "5:00 PM",
+        "venue": "Solterra Assisted Living at Chandler",
+        "address": "350 S Alma School Rd",
+        "city": "Chandler",
+        "description": "Arizona Coalition on Aging East Valley networking mixer every first Wednesday; complimentary appetizers and drinks; everyone welcome.",
+        "event_url": "",
+        "image_url": "images/solterra-chandler-2026-12-02.jpg",
         "has_image": true,
         "contact": "",
         "weekday": "Wednesday",
@@ -105,32 +138,329 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.261607,
-          33.605598
+          -111.877525,
+          33.57575
         ]
       },
       "properties": {
-        "id": "e004",
-        "lat": 33.605598,
-        "lon": -112.261607,
-        "name": "Cogir Wine Down",
+        "id": "e005",
+        "lat": 33.57575,
+        "lon": -111.877525,
+        "name": "Mosaic Charcuterie & Charity",
         "category": "Networking",
         "recurring": false,
         "rsvp": true,
-        "date": "2026-11-25",
-        "date_label": "Wed, Nov 25",
+        "date": "2026-12-03",
+        "date_label": "Thu, Dec 03",
         "start_time": "3:00 PM",
-        "end_time": "5:00 PM",
-        "venue": "Cogir of Peoria",
-        "address": "13391 N 94th Dr",
-        "city": "Peoria",
-        "description": "Wine Down Wednesday; wine and light appetizers. RSVP by Nov 23.",
-        "event_url": "",
-        "image_url": "images/cogir-peoria-2026-11-25.jpg",
+        "end_time": "4:30 PM",
+        "venue": "Mosaic Gardens Memory Care at Scottsdale",
+        "address": "9450 E Mountain View Rd",
+        "city": "Scottsdale",
+        "description": "Networking mixer and fundraiser with charcuterie and refreshments; bring a warm pair of socks for Socks for Souls.",
+        "event_url": "https://www.facebook.com/events/1745540710474890/",
+        "image_url": "images/mosaic-gardens-scottsdale-2026-12-03.jpg",
         "has_image": true,
-        "contact": "623-977-1431",
-        "weekday": "Wednesday",
-        "color": "#2563EB"
+        "contact": "480-769-8201",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.373356,
+          33.651775
+        ]
+      },
+      "properties": {
+        "id": "e006",
+        "lat": 33.651775,
+        "lon": -112.373356,
+        "name": "HSP West Holiday Social",
+        "category": "Networking",
+        "recurring": true,
+        "rsvp": true,
+        "date": "2026-12-03",
+        "date_label": "Thu, Dec 03",
+        "start_time": "4:00 PM",
+        "end_time": "6:00 PM",
+        "venue": "Holiday Vista de la Montana",
+        "address": "18510 N Parkview Pl",
+        "city": "Surprise",
+        "description": "HSP West December holiday social for professionals serving seniors; 50/50 raffle, door prizes welcome; members free, guests $5. RSVP by Nov 30.",
+        "event_url": "https://www.facebook.com/events/1144540268438131/",
+        "image_url": "images/hsp-west-vista-de-la-montana-2026-12-03.jpg",
+        "has_image": true,
+        "contact": "HSPWEST@gmail.com",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.203952,
+          33.564765
+        ]
+      },
+      "properties": {
+        "id": "e007",
+        "lat": 33.564765,
+        "lon": -112.203952,
+        "name": "MorningStar Sip & See",
+        "category": "Open House",
+        "recurring": false,
+        "rsvp": false,
+        "date": "2026-12-03",
+        "date_label": "Thu, Dec 03",
+        "start_time": "4:00 PM",
+        "end_time": "5:00 PM",
+        "venue": "MorningStar at Golden Ridge",
+        "address": "6735 W Golden Ln",
+        "city": "Peoria",
+        "description": "Sip & See open house tours of the community.",
+        "event_url": "https://www.facebook.com/events/1704803847923840/",
+        "image_url": "",
+        "has_image": false,
+        "contact": "",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.047359,
+          33.49283
+        ]
+      },
+      "properties": {
+        "id": "e008",
+        "lat": 33.49283,
+        "lon": -112.047359,
+        "name": "Vintage Golden Hour",
+        "category": "Networking",
+        "recurring": true,
+        "rsvp": false,
+        "date": "2026-12-03",
+        "date_label": "Thu, Dec 03",
+        "start_time": "4:30 PM",
+        "end_time": "6:30 PM",
+        "venue": "Vintage Silver Center",
+        "address": "3909 N 16th St",
+        "city": "Phoenix",
+        "description": "Golden Hour Networking holiday bash, \"our biggest bash of the year\": food, drinks, live entertainment; bring a $15-or-under white elephant gift. SHCSAZ group event.",
+        "event_url": "https://www.facebook.com/events/1740240703717236/",
+        "image_url": "images/vintage-silver-center-2026-12-03.jpg",
+        "has_image": true,
+        "contact": "602-492-2170",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.101412,
+          33.705931
+        ]
+      },
+      "properties": {
+        "id": "e009",
+        "lat": 33.705931,
+        "lon": -112.101412,
+        "name": "Winter Wonderland",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": false,
+        "date": "2026-12-03",
+        "date_label": "Thu, Dec 03",
+        "start_time": "5:00 PM",
+        "end_time": "7:00 PM",
+        "venue": "The Retreat at Alameda (Stellar Living)",
+        "address": "1920 W Alameda Rd",
+        "city": "Phoenix",
+        "description": "Free community event for the whole family: snow, Santa, petting zoo, train rides, s'mores station and food trucks.",
+        "event_url": "https://www.facebook.com/events/1141601351699045/",
+        "image_url": "images/retreat-at-alameda-2026-12-03.jpg",
+        "has_image": true,
+        "contact": "",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.63491,
+          33.24521
+        ]
+      },
+      "properties": {
+        "id": "e010",
+        "lat": 33.24521,
+        "lon": -111.63491,
+        "name": "FirstLight Ribbon Cutting",
+        "category": "Ribbon Cutting",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-04",
+        "date_label": "Fri, Dec 04",
+        "start_time": "11:00 AM",
+        "end_time": "12:00 PM",
+        "venue": "Queen Creek Chamber of Commerce",
+        "address": "22246 S Ellsworth Rd",
+        "city": "Queen Creek",
+        "description": "FirstLight Home Care of Southeast Valley grand opening & ribbon cutting for its Queen Creek chapter; light refreshments. SHCSAZ group event.",
+        "event_url": "https://www.facebook.com/events/1655733102865889/",
+        "image_url": "images/firstlight-queen-creek-2026-12-04.jpg",
+        "has_image": true,
+        "contact": "480-863-5406",
+        "weekday": "Friday",
+        "color": "#9333EA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.325961,
+          33.74404
+        ]
+      },
+      "properties": {
+        "id": "e011",
+        "lat": 33.74404,
+        "lon": -112.325961,
+        "name": "Vista Winds Lunch & Cheer",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-04",
+        "date_label": "Fri, Dec 04",
+        "start_time": "12:30 PM",
+        "end_time": "",
+        "venue": "Vista Winds Retirement Community",
+        "address": "28775 N Vistancia Blvd",
+        "city": "Peoria",
+        "description": "Complimentary lunch at 12:30pm, Sun City Poms performance at 2pm, and community tours (IL / AL / memory support).",
+        "event_url": "https://www.facebook.com/events/2241670960106204/",
+        "image_url": "images/vista-winds-peoria-2026-12-04.jpg",
+        "has_image": true,
+        "contact": "623-253-6680",
+        "weekday": "Friday",
+        "color": "#9333EA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.346934,
+          33.449433
+        ]
+      },
+      "properties": {
+        "id": "e012",
+        "lat": 33.449433,
+        "lon": -112.346934,
+        "name": "Silver Birch Appreciation",
+        "category": "Networking",
+        "recurring": false,
+        "rsvp": false,
+        "date": "2026-12-04",
+        "date_label": "Fri, Dec 04",
+        "start_time": "1:00 PM",
+        "end_time": "3:00 PM",
+        "venue": "Silver Birch of Avondale",
+        "address": "295 E Van Buren St",
+        "city": "Avondale",
+        "description": "Community Appreciation & Wellness Event: partner showcases, time with residents and team, giveaways.",
+        "event_url": "https://www.facebook.com/events/3041741706172742/",
+        "image_url": "images/silver-birch-avondale-2026-12-04.jpg",
+        "has_image": true,
+        "contact": "602-603-8200",
+        "weekday": "Friday",
+        "color": "#9333EA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.245051,
+          33.640975
+        ]
+      },
+      "properties": {
+        "id": "e013",
+        "lat": 33.640975,
+        "lon": -112.245051,
+        "name": "Montecito Symphony Happy Hour",
+        "category": "Networking",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-04",
+        "date_label": "Fri, Dec 04",
+        "start_time": "1:30 PM",
+        "end_time": "3:00 PM",
+        "venue": "The Montecito Senior Living by Cogir",
+        "address": "17271 N 87th Ave",
+        "city": "Peoria",
+        "description": "Happy hour with the North Valley Symphony Orchestra: drinks 1:30\u20132:10pm; live performance 2\u20133pm. RSVP by Thu Dec 3.",
+        "event_url": "https://www.facebook.com/events/1474604958103856/",
+        "image_url": "images/montecito-peoria-2026-12-04.jpg",
+        "has_image": true,
+        "contact": "623-294-4097",
+        "weekday": "Friday",
+        "color": "#9333EA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.89532,
+          33.354215
+        ]
+      },
+      "properties": {
+        "id": "e014",
+        "lat": 33.354215,
+        "lon": -111.89532,
+        "name": "ALHO Annual Gala",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-04",
+        "date_label": "Fri, Dec 04",
+        "start_time": "5:00 PM",
+        "end_time": "11:00 PM",
+        "venue": "Hilton Garden Inn Tempe",
+        "address": "7290 S Price Rd",
+        "city": "Tempe",
+        "description": "2026 Assisted Living Home Owners (ALHO) annual gala: dinner, dancing, door prizes. Tickets $65; call to reserve a seat.",
+        "event_url": "https://www.facebook.com/events/1630080442249189/",
+        "image_url": "images/alho-gala-tempe-2026-12-04.jpg",
+        "has_image": true,
+        "contact": "480-969-5305",
+        "weekday": "Friday",
+        "color": "#9333EA"
       }
     }
   ]
