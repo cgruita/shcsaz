@@ -1,13 +1,13 @@
 # Next week AL events
 
 Week of Mon Nov 30 – Sun Dec 6, 2026.
-Source: Nancy Winters weekly email ("Welcome to the 1st Week of December Networking!", Nov 28; forwarded to Gmail Nov 29, landed in Spam) + 35 attachments + SHCSAZ Facebook Events tab (Voss Speros). Flyers win over text. Map: data/weeks/2026-11-30.csv, version 2026-11-29-1. 14 events on map. Previews: 11.30.2026/preview-2026-11-29(.png|@2x.png).
+Source: Nancy Winters weekly email ("Welcome to the 1st Week of December Networking!", Nov 28; forwarded to Gmail Nov 29, landed in Spam) + 35 attachments + SHCSAZ Facebook Events tab (Voss Speros). Flyers win over text. Map: data/weeks/2026-11-30.csv, version 2026-11-30-1. 14 events on map. Previews: 11.30.2026/preview-2026-11-30(.png|@2x.png).
 
 | id | Date | Time | Event | Host | Address | Care | Source | include |
 |---|---|---|---|---|---|---|---|---|
 | e001 | Tue Dec 1 | 4–5:30pm | Open House: Old Fashioneds & Ornaments | Inspira Arrowhead by Cogir (Lifestyle Center) | 20240 N 78th Ave, Glendale | IL/AL/MC | flyer image004 + email + SHCSAZ FB 3334661343588162; RSVP 623-235-6400 | yes |
 | e002 | Wed Dec 2 | 8–10am | First Wednesday Networking Breakfast | Cogir of Peoria | 13391 N 94th Dr, Peoria 85381 | AL/MC | SHCSAZ FB 1141415498416357 (no flyer) | yes |
-| e003 | Wed Dec 2 | 3–5pm | Wind Down Wednesday | The Ranch Estates at Scottsdale | 9160 E Desert Cove Ave, Scottsdale 85260 | IL/AL | email text only (Nancy wrote "Wind Down"); no flyer, not on SHCSAZ FB | yes |
+| e003 | Wed Dec 2 | 2–4pm | Ugly Sweater Wine Down Wednesday | The Ranch Estates at Scottsdale | 9160 E Desert Cove Ave, Scottsdale 85260 | IL/AL | flyer (downloaded Nov 30; "Wine Down" + 2–4pm beat Nancy's "Wind Down" 3–5pm text); RSVP 480-767-7646; not on SHCSAZ FB | yes |
 | e004 | Wed Dec 2 | 3:30–5pm | AZCOA East Valley Networking Mixer | Solterra Assisted Living at Chandler | 350 S Alma School Rd, Chandler 85224 | AL | flyer IMG_7594 + email (EVCOA 1st Wednesday) | yes |
 | e005 | Thu Dec 3 | 3–4:30pm | Charcuterie & Charity networking mixer/fundraiser | Mosaic Gardens Memory Care | 9450 E Mountain View Rd, Scottsdale 85258 | MC | flyer image006 + SHCSAZ FB 1745540710474890; RSVP 480-769-8201; bring socks for Socks for Souls (flyer header oddly says "at Surprise"; address/website are Scottsdale) | yes |
 | e006 | Thu Dec 3 | 4–6pm | HSP West December Social | Holiday Vista de la Montana | 18510 N Parkview Pl, Surprise 85374 | IL (Holiday) | flyer image024 + SHCSAZ FB 1144540268438131; Nancy's text said The Park at Surprise — flyer wins; RSVP HSPWest@gmail.com by Nov 30; guests $5 | yes |
