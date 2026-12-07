@@ -1,56 +1,53 @@
 # Next week AL events
 
-Week of Mon Nov 30 – Sun Dec 6, 2026.
-Source: Nancy Winters weekly email ("Welcome to the 1st Week of December Networking!", Nov 28; forwarded to Gmail Nov 29, landed in Spam) + 35 attachments + SHCSAZ Facebook Events tab (Voss Speros). Flyers win over text. Map: data/weeks/2026-11-30.csv, version 2026-11-30-1. 14 events on map. Previews: 11.30.2026/preview-2026-11-30(.png|@2x.png).
+Week of Mon Dec 7 – Sat Dec 12, 2026.
+Source: Nancy Winters weekly email ("Welcome to the 2nd Week of December of Connecting!", Dec 5; forwarded by Cristian Dec 7, landed in Gmail Spam) + 29 attachments + SHCSAZ event listings (AllEvents / Facebook, from last week's "coming up"). Flyers win over text. Map: data/weeks/2026-12-07.csv, version 2026-12-07-1. 11 events on map. Previews: 12.07.2026/preview-2026-12-07(.png|@2x.png).
 
 | id | Date | Time | Event | Host | Address | Care | Source | include |
 |---|---|---|---|---|---|---|---|---|
-| e001 | Tue Dec 1 | 4–5:30pm | Open House: Old Fashioneds & Ornaments | Inspira Arrowhead by Cogir (Lifestyle Center) | 20240 N 78th Ave, Glendale | IL/AL/MC | flyer image004 + email + SHCSAZ FB 3334661343588162; RSVP 623-235-6400 | yes |
-| e002 | Wed Dec 2 | 8–10am | First Wednesday Networking Breakfast | Cogir of Peoria | 13391 N 94th Dr, Peoria 85381 | AL/MC | SHCSAZ FB 1141415498416357 (no flyer) | yes |
-| e003 | Wed Dec 2 | 2–4pm | Ugly Sweater Wine Down Wednesday | The Ranch Estates at Scottsdale | 9160 E Desert Cove Ave, Scottsdale 85260 | IL/AL | flyer (downloaded Nov 30; "Wine Down" + 2–4pm beat Nancy's "Wind Down" 3–5pm text); RSVP 480-767-7646; not on SHCSAZ FB | yes |
-| e004 | Wed Dec 2 | 3:30–5pm | AZCOA East Valley Networking Mixer | Solterra Assisted Living at Chandler | 350 S Alma School Rd, Chandler 85224 | AL | flyer IMG_7594 + email (EVCOA 1st Wednesday) | yes |
-| e005 | Thu Dec 3 | 3–4:30pm | Charcuterie & Charity networking mixer/fundraiser | Mosaic Gardens Memory Care | 9450 E Mountain View Rd, Scottsdale 85258 | MC | flyer image006 + SHCSAZ FB 1745540710474890; RSVP 480-769-8201; bring socks for Socks for Souls (flyer header oddly says "at Surprise"; address/website are Scottsdale) | yes |
-| e006 | Thu Dec 3 | 4–6pm | HSP West December Social | Holiday Vista de la Montana | 18510 N Parkview Pl, Surprise 85374 | IL (Holiday) | flyer image024 + SHCSAZ FB 1144540268438131; Nancy's text said The Park at Surprise — flyer wins; RSVP HSPWest@gmail.com by Nov 30; guests $5 | yes |
-| e007 | Thu Dec 3 | 4–5pm | Sip & See Open House Tours | MorningStar at Golden Ridge | 6735 W Golden Ln, Peoria | AL/MC | SHCSAZ FB 1704803847923840 only (not in Nancy's email) | yes |
-| e008 | Thu Dec 3 | 4:30–6:30pm | Golden Hour Networking Holiday Bash | Vintage Silver Center | 3909 N 16th St, Phoenix 85016 | day program | flyer image025 + email + SHCSAZ FB 1740240703717236; kept as SHCSAZ group event like Nov 5 (borderline) | yes |
-| e009 | Thu Dec 3 | 5–7pm | Winter Wonderland (free family event) | The Retreat at Alameda (Stellar Living) | 1920 W Alameda Rd, Phoenix 85085 | AL/MC | flyer image007 + SHCSAZ FB 1141601351699045 | yes |
-| e010 | Fri Dec 4 | 11am–12pm | Grand Opening & Ribbon Cutting: FirstLight Home Care Queen Creek | FirstLight Home Care of Southeast Valley (SHCSAZ event) | Queen Creek Chamber, 22246 S Ellsworth Rd, Queen Creek 85142 | home care (approved by Cristian Nov 23) | flyer image008 + SHCSAZ FB 1655733102865889; RSVP 480-863-5406 | yes |
-| e011 | Fri Dec 4 | 12:30pm | Lunch and Cheer: the Sun City Poms | Vista Winds Retirement Community | 28775 N Vistancia Blvd, Peoria 85383 | IL/AL/MC (per flyer) | flyer image027 + SHCSAZ FB 2241670960106204; lunch 12:30pm, Poms 2pm; RSVP 623-253-6680 | yes |
-| e012 | Fri Dec 4 | 1–3pm | Community Appreciation & Wellness Event | Silver Birch of Avondale | 295 E Van Buren St, Avondale 85323 | AL/MC | flyer image011 + SHCSAZ FB 3041741706172742; 602-603-8200 | yes |
-| e013 | Fri Dec 4 | 1:30–3pm | Happy Hour with North Valley Symphony Orchestra | The Montecito Senior Living by Cogir | 17271 N 87th Ave, Peoria 85382 | AL (LIC AL12198C) | flyer image003 (glitchy double image) + SHCSAZ FB 1474604958103856; RSVP by Dec 3, 623-294-4097 | yes |
-| e014 | Fri Dec 4 | 5–11pm | 2026 ALHO Annual Gala | ALHO (Assisted Living Home Owners) at Hilton Garden Inn Tempe | 7290 S Price Rd, Tempe 85283 | AL industry association | flyer image012 + SHCSAZ FB 1630080442249189; $65 tickets, 480-969-5305 (borderline: AL association event at a hotel) | yes |
+| e001 | Tue Dec 8 | 9–10:30am | Spotlight East Valley (breakfast) | Acoya Mesa by Cogir | 6502 E Brown Rd, Mesa 85205 | IL/AL/MC | email + flyer image001 (FB screenshot, "Event Hosted by Spotlight Senior Services"); RSVP to community 480-275-8300 | yes |
+| e002 | Tue Dec 8 | 2–3pm | Sun City Sings Performance | The Montecito Senior Living by Cogir | 17271 N 87th Ave, Peoria 85382 | AL | SHCSAZ AllEvents flyer + FB 1184473724246739 (last week's coming up); not in Nancy's email; RSVP by Dec 7, (623) 294-4097 | yes |
+| e003 | Wed Dec 9 | 11am–5pm | Grand Opening | Lake Pleasant Senior Living | 9845 W Calle Lejos, Peoria 85383 | AL/MC | flyer image026 says GRAND OPENING (Nancy's text said "Open House"); 623-384-0066 | yes |
+| e004 | Wed Dec 9 | 1:30–3:30pm | Celebrate the Holidays | Brookdale Union Hills | 9296 W Union Hills Dr, Peoria 85382 | MC (Alzheimer's & dementia care) | SHCSAZ AllEvents flyer + FB 1459176515644644 (coming up); not in Nancy's email; RSVP by Dec 7, (623) 362-2700 | yes |
+| e005 | Wed Dec 9 | 3:30–5pm | HSP East Valley Social | The Park at Copper Creek | 901 S 94th St, Chandler 85224 | IL community (HSP at a community) | email + flyer image029 + FB 1127907266508667; RSVP hspeastvalley@gmail.com; limit 60 | yes |
+| e006 | Wed Dec 9 | 5–6pm | Hanukkah Celebration | The Montecito Senior Living by Cogir | 17271 N 87th Ave, Peoria 85382 | AL | SHCSAZ AllEvents flyer + FB 1841488387191054 (coming up); not in Nancy's email; RSVP by Dec 8 | yes |
+| e007 | Thu Dec 10 | 11:30am–1pm | Spotlight Scottsdale/Phoenix (luncheon) | Sunrise of North Scottsdale | 13850 N Frank Lloyd Wright Blvd, Scottsdale 85260 | AL/MC | flyer image032 (11:30am) + Meetup (11:30am–1pm) beat Nancy's text 9–10:30am; RSVP by Dec 8, 480-945-3600 | yes |
+| e008 | Thu Dec 10 | 3–5pm | Thirsty Thursdays referral partner happy hour | Maravilla Scottsdale | 7325 E Princess Blvd, Scottsdale 85255 | AL/MC | email + flyer image036; RSVP 480-360-5279 | yes |
+| e009 | Thu Dec 10 | 3:30–5:30pm | Help Our Furry Friends in Need happy hour & donation drive | Cogir of Gilbert | 580 S Gilbert Rd, Gilbert 85296 | IL/AL/MC | email + flyer image037; RSVP by Dec 8, 480-632-9400 | yes |
+| e010 | Fri Dec 11 | 4:30–8:30pm | Arizona Senior Advisors Christmas Party | Arizona Senior Advisors (AL nonprofit association) at Park Terrace Senior Living | 2577 W Greenway Rd, Phoenix 85023 | AL | email + flyer image041 (flyer 4:30–8:30pm beats text 4–8:30pm); secret Santa ≤ $40; RSVP by Dec 7 | yes (borderline: association party at a community) |
+| e011 | Fri Dec 11 | 5–7pm | Holiday Family Night | Lavender Lane Senior Living | 6033 E Arbor Ave, Mesa 85206 | IL/AL/MC | SHCSAZ AllEvents flyer + FB 1842483793743075 (coming up); not in Nancy's email; RSVP (480) 654-8200 | yes |
 
 ## Dropped / skip (this window)
-- Mon Nov 30 — nothing listed (Monday anyway).
-- Tue Dec 1, 9–10am — Brookdale Baywood / Banner RAIN breakfast — RAIN.
-- Tue Dec 1, 11:30am–1pm (FB: 12pm) — 1st Tuesdays Lunch Mixer, Seven Brothers Burgers, 24750 S Ellsworth Rd, Queen Creek — restaurant mixer. IMG_7593 + image017.
-- Tue Dec 1, 11:30am — 101 Referral, Park Terrace — 101 Referral. image015.
-- Tue Dec 1, 4pm (flyer 5–8pm) — Rockin Rob karaoke, Arizona Golf Resort — Rockin Rob. IMG_6630 / image016.
-- Tue Dec 1, 6:30–7:30pm — 101 Referral Tuesday Zoom — 101 + Zoom. IMG_7598.
-- Tue Dec 1, 7:30pm — Forward Loans homebuyer webinar — webinar. IMG_8297.
-- Wed Dec 2, 9–10am — LegalShield/Empower coffee mixer, Rudy's BBQ, Gilbert — coffee/restaurant mixer. "Nancy coffee meeting.PNG".
-- Wed Dec 2, 10–11am — Recognizing and Avoiding Scams workshop, Benevilla, 16752 N Greasewood St, Surprise — adult day/nonprofit, not AL. image005 + SHCSAZ FB 2961204004245119.
-- Wed Dec 2, 11:30am–1pm — 1st Wednesday Lunch & Leads, Shy's Pizza, Gilbert — restaurant mixer. image018.
-- Wed Dec 2, 2pm — Medicare 101 Lunch & Learn (ArchWell Health / Speros Financial), Little Mesa Cafe, 3929 E Main St #33, Mesa — clinic/financial at a restaurant. image014 + SHCSAZ FB 1010028138813431.
-- Wed Dec 2, 5:45–7:15pm — Women's Networking League happy hour, The Hub, Ahwatukee — general mixer. image009.
-- Thu Dec 3, 7:30–8:45am — Chandler Business Alliance — business group. image001.
-- Thu Dec 3, 11:30am–1pm — 101 Referral, Zipps Glendale — 101 Referral.
-- Thu Dec 3, 11:30am–1pm — Everything East Mesa Elite — realtor group. image010.
-- Thu Dec 3, 3:30pm — Christmas Concert with Tremble Clefs, East Mesa Christian Church, 706 S Greenfield Rd, Mesa — hosted by Glory Days Senior Day Program (adult day, per flyer image023). SHCSAZ FB 2184854512437659.
-- Thu Dec 3, 5–8pm — CMSA Arizona Holiday Party & Toy Drive, Venue 8600, Scottsdale — case-manager association, no AL host. image026.
-- Thu Dec 3, 6–7:30pm — Holiday Therapy Sampling Night, Greenway Cotton Chiropractic, Surprise — clinic.
-- Thu Dec 3, 7:30–11pm — Rockin Rob at Pacino's, Mesa — Rockin Rob.
-- Fri Dec 4, 9am — RAIN South Sun City/Peoria at The Mission at Agua Fria, 8880 N 107th Ave — RAIN. image019.
-- Sat Dec 5, 10am–1pm (FB says 10am–2pm; flyer wins) — Vendor Fair / Holiday Market: Sip, Shop and Stroll, Vista Winds (flyer: "Vista Winds Independent Living"), organized by Smooth Transitions — vendor fair recruiting vendors (borderline; add if Cristian wants it). image013 + SHCSAZ FB 1094354350272844.
-- Not events: image002 (LegalShield/IDShield logos), image020 (Cogir Gilbert pet-rescue donation drive through 12/10, 580 S Gilbert Rd), image021/022 (Forge Tower vendors wanted / Christmas Market Dec 19, Mesa — not AL), image028 (icon), IMG_7590 (RAIN September schedule), image015 (101 schedule).
+- Mon Dec 7 — nothing listed (Monday anyway).
+- Tue Dec 8, 10am–1pm — Senior Connection Health & Resource Fair, Sun Lakes Country Club — vendor/resource fair, no AL home host. image015.
+- Tue Dec 8, 11:30am–1pm — 101 Referral, Dave & Buster's Glendale — 101 Referral. image021.
+- Tue Dec 8, 4pm — Rockin Rob karaoke, Arizona Golf Resort — Rockin Rob. image022.
+- Tue Dec 8, 5–8pm — Networked Live Holiday Party, Dave & Buster's Tempe — restaurant mixer. image023.
+- Tue Dec 8, 6:30pm — 101 Referral weekly Zoom — 101 + Zoom.
+- Tue Dec 8, 7:30pm — Forward Loans homebuyer webinar — webinar. image024.
+- Wed Dec 9, 9–10am — Empower coffee mixer, Rudy's BBQ Gilbert — coffee mixer. image025.
+- Wed Dec 9, 11:30am–1pm — CBA Lunch Bunch, Nando's Chandler — chamber/restaurant. image027.
+- Wed Dec 9, 3–4:30pm — West Valley 2nd Wednesday Alignable, Biscuits Café Surprise — general mixer. image028.
+- Wed Dec 9, 5–8pm — WNL & Female Edge Christmas Party, Stone & Vine Chandler — restaurant. image030. (Flyer 5–8pm vs text 5–7:30pm.)
+- Thu Dec 10, 7:30–8:45am — Chandler Business Alliance — business group. image031.
+- Thu Dec 10, 11am–1pm — Mesa Chamber Holiday Lunch Mob, Alessia's — chamber/restaurant.
+- Thu Dec 10, 11am–1pm — Bridge Networking, Apache Junction Multi-Gen Center — general networking. image033.
+- Thu Dec 10, 11:30am–12:30pm — SmallBiz Growth Hub, Zzeeks Pizza Tempe — restaurant/business. image034.
+- Thu Dec 10, 11:30am–1pm — 101 Referral, Yama Sushi House — 101 Referral.
+- Thu Dec 10, 3–5:30pm — 101 Holiday Jingle & Mingle, Fogo de Chão Peoria — 101 Referral. image035.
+- Thu Dec 10, 5:30pm — Chandler Business Mixer, QuartHaus — general mixer. image038.
+- Thu Dec 10, 7:30pm — Rockin Rob, Pacino's Mesa — Rockin Rob. image039.
+- Fri Dec 11, 11:30am–1pm — IMPACT for Enterprising Women, Chompie's — restaurant. image040.
+- Fri Dec 11, 9am–12pm — Benevilla dementia-friendly holiday festival, Sun City Christian Church — adult day/nonprofit, not AL (last week skip).
+- Fri Dec 11, 4pm — Rockin Rob, Arizona Golf Resort — Rockin Rob.
+- Fri Dec 11, 6pm — Kringle-Oke Christmas, 414 Pub and Pizza, Mesa — bar/restaurant. image042.
+- Sat Dec 12, 10:30am–12pm — Arizona LegalShield Super Saturday, Hyatt Place Mesa — legal. image043.
+- Sat Dec 12, 5pm — V.A.L.U.E Christmas Party, Pacific Buffet Glendale — restaurant. image044.
+- Not events: image045 (Forge Tower vendors wanted), image046 (Forge Tower Christmas Market Dec 19), image047 (icon).
 
 ## Later weeks / coming up
-- Tue Dec 8, 2–3pm — Sun City Sings at The Montecito, 17271 N 87th Ave, Peoria — https://www.facebook.com/events/1184473724246739/
-- Wed Dec 9, 1:30–3:30pm — Celebrate the Holidays at Brookdale Union Hills, 9296 W Union Hills Dr, Peoria — https://www.facebook.com/events/1459176515644644/
-- Wed Dec 9, 3:30–5pm — HSP East Valley Social at The Park at Copper Creek, 901 S 94th St, Chandler — https://www.facebook.com/events/1127907266508667/
-- Wed Dec 9, 5–6pm — Hanukkah Celebration at The Montecito, Peoria — https://www.facebook.com/events/1841488387191054/
-- Fri Dec 11, 5–7pm — Holiday Family Night at Lavender Lane, 6033 E Arbor Ave, Mesa — https://www.facebook.com/events/1842483793743075/
 - Tue Dec 15 — National Cupcake Day Tours at Desert Winds
 - Tue Dec 15 — Casino Lights & Winter Nights at Ridges at Peoria
+- Wed Dec 16 — Holiday Open House Networking Party, Glendale (SHCSAZ)
 - Thu Dec 17 — SHCSAZ Ugly Sweater Party
-- Skip later: Fri Dec 11 Benevilla dementia festival (adult day); Sat Dec 12 V.A.L.U.E party at Pacific Buffet (restaurant); Sat Dec 19 Forge Tower Christmas Market, Mesa (not AL).
+- Sat Dec 19 — Forge Tower Christmas Market, Mesa (not AL)
