@@ -322,11 +322,11 @@
         "venue": "Park Terrace Senior Living",
         "address": "2577 W Greenway Rd",
         "city": "Phoenix",
-        "description": "2026 Arizona Senior Advisors Christmas Party at Park Terrace Senior Living: secret Santa gift exchange (gift of no more than $40). RSVP by Dec 7.",
-        "event_url": "",
+        "description": "2026 Arizona Senior Advisors Christmas Party at Park Terrace Senior Living. Secret Santa gift exchange (bring a gift of no more than $40). RSVP requested by Dec 7. Info: arizonasenioradvisors.org",
+        "event_url": "https://www.facebook.com/events/1153445493777426/",
         "image_url": "images/arizona-senior-advisors-park-terrace-2026-12-11.jpg",
         "has_image": true,
-        "contact": "www.arizonasenioradvisors.org",
+        "contact": "arizonasenioradvisors.org",
         "weekday": "Friday",
         "color": "#9333EA"
       }
