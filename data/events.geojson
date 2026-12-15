@@ -72,45 +72,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.115546,
-          33.623719
-        ]
-      },
-      "properties": {
-        "id": "e003",
-        "lat": 33.623719,
-        "lon": -112.115546,
-        "name": "Park Terrace Wills & Estate Essentials",
-        "category": "Networking",
-        "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-15",
-        "date_label": "Tue, Dec 15",
-        "start_time": "11:30 AM",
-        "end_time": "1:00 PM",
-        "venue": "Park Terrace Senior Living by Cogir",
-        "address": "2577 W Greenway Rd",
-        "city": "Phoenix",
-        "description": "Planning Ahead: Understanding Wills, Powers of Attorney and Estate Essentials, presented by Nancy Winters of LegalShield, hosted by Park Terrace. RSVP by Mon Dec 14.",
-        "event_url": "",
-        "image_url": "images/park-terrace-wills-education-2026-12-15.jpg",
-        "has_image": true,
-        "contact": "(602) 905-5788 / ContactParkTerrace@CogirUSA.com",
-        "weekday": "Tuesday",
-        "color": "#DC2626"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -111.84311,
           33.26364
         ]
       },
       "properties": {
-        "id": "e004",
+        "id": "e003",
         "lat": 33.26364,
         "lon": -111.84311,
         "name": "Cadence Home for the Holidays",
@@ -143,7 +110,7 @@
         ]
       },
       "properties": {
-        "id": "e005",
+        "id": "e004",
         "lat": 33.6494,
         "lon": -112.256587,
         "name": "Ridges Casino Lights",
@@ -176,7 +143,7 @@
         ]
       },
       "properties": {
-        "id": "e006",
+        "id": "e005",
         "lat": 33.637695,
         "lon": -111.999767,
         "name": "Paradise Valley Cottage Tour",
@@ -209,7 +176,7 @@
         ]
       },
       "properties": {
-        "id": "e007",
+        "id": "e006",
         "lat": 33.65155,
         "lon": -112.258455,
         "name": "West Valley Spotlight Luncheon",
@@ -242,7 +209,7 @@
         ]
       },
       "properties": {
-        "id": "e008",
+        "id": "e007",
         "lat": 33.656074,
         "lon": -111.888764,
         "name": "Scottsdale HSP Mixer",
@@ -275,7 +242,7 @@
         ]
       },
       "properties": {
-        "id": "e009",
+        "id": "e008",
         "lat": 33.610881,
         "lon": -111.861715,
         "name": "Sunrise North Scottsdale Nutcracker",
@@ -303,45 +270,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.196767,
-          33.67877
-        ]
-      },
-      "properties": {
-        "id": "e010",
-        "lat": 33.67877,
-        "lon": -112.196767,
-        "name": "Reloaded & Redefined Holiday Open House",
-        "category": "Networking",
-        "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-16",
-        "date_label": "Wed, Dec 16",
-        "start_time": "5:00 PM",
-        "end_time": "8:00 PM",
-        "venue": "Reloaded & Redefined",
-        "address": "6357 W Quail Ave",
-        "city": "Glendale",
-        "description": "Holiday Open House Networking Party: food, drinks, music and festive fun; business raffle and prizes.",
-        "event_url": "https://www.facebook.com/events/1695044465741705",
-        "image_url": "images/reloaded-redefined-glendale-2026-12-16.jpg",
-        "has_image": true,
-        "contact": "623-695-4489 / reloadedandredefined.com",
-        "weekday": "Wednesday",
-        "color": "#2563EB"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -112.346934,
           33.449433
         ]
       },
       "properties": {
-        "id": "e011",
+        "id": "e009",
         "lat": 33.449433,
         "lon": -112.346934,
         "name": "Silver Birch Angel Tree",
@@ -374,7 +308,7 @@
         ]
       },
       "properties": {
-        "id": "e012",
+        "id": "e010",
         "lat": 33.653882,
         "lon": -111.994593,
         "name": "Brookdale Desert Ridge ALZ Walk",
@@ -407,7 +341,7 @@
         ]
       },
       "properties": {
-        "id": "e013",
+        "id": "e011",
         "lat": 33.605598,
         "lon": -112.261607,
         "name": "Cogir Peoria Palliative Care Talk",
@@ -440,7 +374,7 @@
         ]
       },
       "properties": {
-        "id": "e014",
+        "id": "e012",
         "lat": 33.53072,
         "lon": -112.039285,
         "name": "SHCSAZ Ugly Sweater Party",
@@ -473,7 +407,7 @@
         ]
       },
       "properties": {
-        "id": "e015",
+        "id": "e013",
         "lat": 33.581608,
         "lon": -111.922271,
         "name": "Acoya Shea Home for the Holidays",
@@ -506,7 +440,7 @@
         ]
       },
       "properties": {
-        "id": "e016",
+        "id": "e014",
         "lat": 33.409132,
         "lon": -111.697095,
         "name": "Inspirations Mesa Sleigh Girls Party",
@@ -539,7 +473,7 @@
         ]
       },
       "properties": {
-        "id": "e017",
+        "id": "e015",
         "lat": 33.43832,
         "lon": -111.69023,
         "name": "Acoya Mesa Welcome to the Jungle",
@@ -572,7 +506,7 @@
         ]
       },
       "properties": {
-        "id": "e018",
+        "id": "e016",
         "lat": 33.34597,
         "lon": -111.718445,
         "name": "Cogir Morrison Ranch Home for the Holidays",
@@ -605,7 +539,7 @@
         ]
       },
       "properties": {
-        "id": "e019",
+        "id": "e017",
         "lat": 33.579119,
         "lon": -111.922493,
         "name": "Sunrise Scottsdale Cocktails & Connections",

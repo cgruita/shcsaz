@@ -170,9 +170,31 @@ def render(S, out):
     for i, f in enumerate(feats, 1):
         days.setdefault(f["properties"]["date"], []).append((i, f["properties"]))
     rows = n + len(days)
-    avail = H - 170 - 70
-    lh = max(18, min(30, avail // max(rows, 1)))
-    nf, df = font("Arial.ttf", q(lh - 9)), font("Arial Bold.ttf", q(lh - 9))
+    # Footer band: the "Map by" logo sits at the bottom of the panel. Reserve space for it
+    # (logo box top minus a gap) so the event list never runs under the logo.
+    LOGO_H, FOOTER_BOTTOM, GAP = 34, 30, 10
+    src = LOGO_LG if S > 1 and os.path.exists(LOGO_LG) else LOGO
+    has_logo = os.path.exists(src)
+    footer_top = (H - FOOTER_BOTTOM - LOGO_H - 4 - GAP) if has_logo else (H - 24)
+    list_top = 168
+    avail = footer_top - list_top
+    lh = max(12, min(30, avail // max(rows, 1)))
+    # If even the smallest readable rows would overflow, shrink the logo to make room.
+    logo_on_map = False
+    if has_logo and rows * 16 > avail:
+        LOGO_H = 24
+        footer_top = H - FOOTER_BOTTOM - LOGO_H - 4 - GAP
+        avail = footer_top - list_top
+        lh = max(12, min(30, avail // max(rows, 1)))
+    # Still too many rows: move the credit (logo + URL) onto the map's bottom-left corner
+    # and give the list the full panel height down to the bottom margin.
+    if rows * 12 > avail:
+        logo_on_map = True
+        footer_top = H - 16
+        avail = footer_top - list_top
+        lh = max(9, min(30, avail // max(rows, 1)))
+    fs = max(9, lh - 9)
+    nf, df = font("Arial.ttf", q(fs)), font("Arial Bold.ttf", q(fs))
     y = q(168)
     tcol = d.textlength("10:30–11:30a", font=df) * 0 + d.textlength("12:30–4:30p", font=df)
     for ds, evs in days.items():
@@ -181,8 +203,10 @@ def render(S, out):
         y += q(lh)
         for i, p in evs:
             cy = y + q((lh - 9) // 2 + 1)
-            d.ellipse((x0, cy - q(9), x0 + q(18), cy + q(9)), fill=p["color"])
-            d.text((x0 + q(9), cy), str(i), font=font("Arial Bold.ttf", q(11)), fill="white", anchor="mm")
+            nr = min(9, (lh - 2) / 2)
+            cy = y + q(fs) // 2 + q(1)
+            d.ellipse((x0 + q(9 - nr), cy - q(nr), x0 + q(9 + nr), cy + q(nr)), fill=p["color"])
+            d.text((x0 + q(9), cy), str(i), font=font("Arial Bold.ttf", q(min(11, int(nr * 1.25)))), fill="white", anchor="mm")
             tx = x0 + q(28)
             t = short_time(p)
             if d.textlength(t, font=df) > tcol:
@@ -191,18 +215,34 @@ def render(S, out):
             d.text((tx + tcol + q(8), y), fit(d, p["name"], nf, P2 - tx - tcol - q(38)), font=nf, fill="white")
             y += q(lh)
 
-    # credit
-    src = LOGO_LG if S > 1 and os.path.exists(LOGO_LG) else LOGO
-    if os.path.exists(src):
+    # credit (logo size chosen above so the list stays clear of it)
+    if logo_on_map:
+        cf = font("Arial.ttf", q(14))
+        base_y = H2 - q(14)
+        cx = P2 + q(14)
+        d.text((cx, base_y - q(12)), "Map by", font=cf, fill=NAVY, anchor="lm")
+        cx += q(58)
+        if has_logo:
+            logo = Image.open(src).convert("RGBA")
+            lh2 = q(26)
+            logo = logo.resize((int(logo.width * lh2 / logo.height), lh2), Image.LANCZOS)
+            ly = base_y - lh2 - q(1)
+            d.rounded_rectangle((cx - q(6), ly - q(4), cx + logo.width + q(6), ly + lh2 + q(4)), radius=q(8), fill="white", outline=LINE)
+            img.paste(logo, (cx, ly), logo)
+            cx += logo.width + q(16)
+        d.text((cx, base_y - q(12)), "assistedlivingevents.com", font=cf, fill=NAVY, anchor="lm",
+               stroke_width=q(3), stroke_fill="white")
+    elif has_logo:
         logo = Image.open(src).convert("RGBA")
-        lh2 = q(34)
+        lh2 = q(LOGO_H)
         logo = logo.resize((int(logo.width * lh2 / logo.height), lh2), Image.LANCZOS)
         cf = font("Arial.ttf", q(14))
         d.text((x0, H2 - q(30) - lh2 // 2), "Map by", font=cf, fill=MUTED, anchor="lm")
         lx, ly = x0 + q(72), H2 - q(30) - lh2
         d.rounded_rectangle((lx - q(8), ly - q(4), lx + logo.width + q(8), ly + lh2 + q(4)), radius=q(8), fill="white")
         img.paste(logo, (lx, ly), logo)
-    d.text((P2 - q(30), H2 - q(30) - q(17)), "assistedlivingevents.com", font=font("Arial.ttf", q(14)), fill=MUTED, anchor="rm")
+    if not logo_on_map:
+        d.text((P2 - q(30), H2 - q(30) - q(17)), "assistedlivingevents.com", font=font("Arial.ttf", q(14)), fill=MUTED, anchor="rm")
 
     img.save(out, optimize=True)
     print(f"Wrote {out} ({n} events, {label})")
