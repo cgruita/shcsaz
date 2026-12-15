@@ -303,12 +303,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.921308,
+          33.636133
+        ]
+      },
+      "properties": {
+        "id": "e010",
+        "lat": 33.636133,
+        "lon": -111.921308,
+        "name": "Coffee & Connection East Valley",
+        "category": "Networking",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-17",
+        "date_label": "Thu, Dec 17",
+        "start_time": "9:00 AM",
+        "end_time": "10:30 AM",
+        "venue": "Paris Baguette (outdoor patio)",
+        "address": "16495 N Scottsdale Rd #5A-1",
+        "city": "Scottsdale",
+        "description": "Coffee & Connection \u2013 East Valley, hosted by Jonathan Grosvenor (Placement Specialist & Assisted Living Manager). Register on Luma.",
+        "event_url": "https://luma.com/w2btmuhn",
+        "image_url": "images/coffee-connection-east-valley-scottsdale-2026-12-17.jpg",
+        "has_image": true,
+        "contact": "",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -111.994593,
           33.653882
         ]
       },
       "properties": {
-        "id": "e010",
+        "id": "e011",
         "lat": 33.653882,
         "lon": -111.994593,
         "name": "Brookdale Desert Ridge ALZ Walk",
@@ -341,7 +374,7 @@
         ]
       },
       "properties": {
-        "id": "e011",
+        "id": "e012",
         "lat": 33.605598,
         "lon": -112.261607,
         "name": "Cogir Peoria Palliative Care Talk",
@@ -374,7 +407,7 @@
         ]
       },
       "properties": {
-        "id": "e012",
+        "id": "e013",
         "lat": 33.53072,
         "lon": -112.039285,
         "name": "SHCSAZ Ugly Sweater Party",
@@ -407,7 +440,7 @@
         ]
       },
       "properties": {
-        "id": "e013",
+        "id": "e014",
         "lat": 33.581608,
         "lon": -111.922271,
         "name": "Acoya Shea Home for the Holidays",
@@ -440,7 +473,7 @@
         ]
       },
       "properties": {
-        "id": "e014",
+        "id": "e015",
         "lat": 33.409132,
         "lon": -111.697095,
         "name": "Inspirations Mesa Sleigh Girls Party",
@@ -473,7 +506,7 @@
         ]
       },
       "properties": {
-        "id": "e015",
+        "id": "e016",
         "lat": 33.43832,
         "lon": -111.69023,
         "name": "Acoya Mesa Welcome to the Jungle",
@@ -506,7 +539,7 @@
         ]
       },
       "properties": {
-        "id": "e016",
+        "id": "e017",
         "lat": 33.34597,
         "lon": -111.718445,
         "name": "Cogir Morrison Ranch Home for the Holidays",
@@ -539,7 +572,7 @@
         ]
       },
       "properties": {
-        "id": "e017",
+        "id": "e018",
         "lat": 33.579119,
         "lon": -111.922493,
         "name": "Sunrise Scottsdale Cocktails & Connections",
