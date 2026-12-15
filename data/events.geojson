@@ -72,12 +72,78 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -112.115546,
+          33.623719
+        ]
+      },
+      "properties": {
+        "id": "e003",
+        "lat": 33.623719,
+        "lon": -112.115546,
+        "name": "Park Terrace Wills & Estate Essentials",
+        "category": "Networking",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-15",
+        "date_label": "Tue, Dec 15",
+        "start_time": "11:30 AM",
+        "end_time": "1:00 PM",
+        "venue": "Park Terrace Senior Living by Cogir",
+        "address": "2577 W Greenway Rd",
+        "city": "Phoenix",
+        "description": "Planning Ahead: Understanding Wills, Powers of Attorney and Estate Essentials, presented by Nancy Winters of LegalShield, hosted by Park Terrace. RSVP by Mon Dec 14.",
+        "event_url": "",
+        "image_url": "images/park-terrace-wills-education-2026-12-15.jpg",
+        "has_image": true,
+        "contact": "(602) 905-5788 / ContactParkTerrace@CogirUSA.com",
+        "weekday": "Tuesday",
+        "color": "#DC2626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.84311,
+          33.26364
+        ]
+      },
+      "properties": {
+        "id": "e004",
+        "lat": 33.26364,
+        "lon": -111.84311,
+        "name": "Cadence Home for the Holidays",
+        "category": "Open House",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-15",
+        "date_label": "Tue, Dec 15",
+        "start_time": "2:00 PM",
+        "end_time": "4:00 PM",
+        "venue": "Cadence Living Chandler by Cogir",
+        "address": "100 W Queen Creek Rd",
+        "city": "Chandler",
+        "description": "Home for the Holidays open house: live music, desserts and drinks 2\u20134pm; apartment tours 2\u20133pm. RSVP by Thu Dec 10.",
+        "event_url": "",
+        "image_url": "images/cadence-chandler-home-for-holidays-2026-12-15.jpg",
+        "has_image": true,
+        "contact": "jill.taylor@cogirusa.com / 480-534-1900",
+        "weekday": "Tuesday",
+        "color": "#DC2626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -112.256587,
           33.6494
         ]
       },
       "properties": {
-        "id": "e003",
+        "id": "e005",
         "lat": 33.6494,
         "lon": -112.256587,
         "name": "Ridges Casino Lights",
@@ -110,7 +176,7 @@
         ]
       },
       "properties": {
-        "id": "e004",
+        "id": "e006",
         "lat": 33.637695,
         "lon": -111.999767,
         "name": "Paradise Valley Cottage Tour",
@@ -143,7 +209,7 @@
         ]
       },
       "properties": {
-        "id": "e005",
+        "id": "e007",
         "lat": 33.65155,
         "lon": -112.258455,
         "name": "West Valley Spotlight Luncheon",
@@ -171,12 +237,78 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.888764,
+          33.656074
+        ]
+      },
+      "properties": {
+        "id": "e008",
+        "lat": 33.656074,
+        "lon": -111.888764,
+        "name": "Scottsdale HSP Mixer",
+        "category": "Networking",
+        "recurring": true,
+        "rsvp": true,
+        "date": "2026-12-16",
+        "date_label": "Wed, Dec 16",
+        "start_time": "3:30 PM",
+        "end_time": "5:00 PM",
+        "venue": "Revel McDowell Mountain",
+        "address": "8890 E Legacy Blvd",
+        "city": "Scottsdale",
+        "description": "Every 3rd Wednesday Scottsdale HSP mixer hosted by Revel McDowell Mountain (independent living community). Register by emailing Charlie Clifford.",
+        "event_url": "",
+        "image_url": "",
+        "has_image": false,
+        "contact": "charlie.clifford@aol.com",
+        "weekday": "Wednesday",
+        "color": "#2563EB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.861715,
+          33.610881
+        ]
+      },
+      "properties": {
+        "id": "e009",
+        "lat": 33.610881,
+        "lon": -111.861715,
+        "name": "Sunrise North Scottsdale Nutcracker",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-16",
+        "date_label": "Wed, Dec 16",
+        "start_time": "4:00 PM",
+        "end_time": "6:00 PM",
+        "venue": "Sunrise of North Scottsdale",
+        "address": "13850 N Frank Lloyd Wright Blvd",
+        "city": "Scottsdale",
+        "description": "Nutcracker Holiday Celebration: live classical music under the stars, festive nutcracker making, a community-wide give back to Family Promise, and holiday magic. Residents, families, friends and partners welcome. RSVP today.",
+        "event_url": "",
+        "image_url": "images/sunrise-north-scottsdale-nutcracker-2026-12-16.jpg",
+        "has_image": true,
+        "contact": "480-945-3600 / northscottsdale.dos2@sunriseseniorliving.com",
+        "weekday": "Wednesday",
+        "color": "#2563EB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -112.196767,
           33.67877
         ]
       },
       "properties": {
-        "id": "e006",
+        "id": "e010",
         "lat": 33.67877,
         "lon": -112.196767,
         "name": "Reloaded & Redefined Holiday Open House",
@@ -190,7 +322,7 @@
         "venue": "Reloaded & Redefined",
         "address": "6357 W Quail Ave",
         "city": "Glendale",
-        "description": "Holiday Open House Networking Party with dinner and drinks. Please RSVP by Dec 1.",
+        "description": "Holiday Open House Networking Party: food, drinks, music and festive fun; business raffle and prizes.",
         "event_url": "https://www.facebook.com/events/1695044465741705",
         "image_url": "images/reloaded-redefined-glendale-2026-12-16.jpg",
         "has_image": true,
@@ -209,7 +341,7 @@
         ]
       },
       "properties": {
-        "id": "e007",
+        "id": "e011",
         "lat": 33.449433,
         "lon": -112.346934,
         "name": "Silver Birch Angel Tree",
@@ -237,12 +369,78 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.994593,
+          33.653882
+        ]
+      },
+      "properties": {
+        "id": "e012",
+        "lat": 33.653882,
+        "lon": -111.994593,
+        "name": "Brookdale Desert Ridge ALZ Walk",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": false,
+        "date": "2026-12-17",
+        "date_label": "Thu, Dec 17",
+        "start_time": "11:00 AM",
+        "end_time": "2:00 PM",
+        "venue": "Brookdale Desert Ridge",
+        "address": "4050 E Bluefield Ave",
+        "city": "Phoenix",
+        "description": "Alzheimer's Walk fundraiser in partnership with the Alzheimer's Association: community-wide walk, vendors, farmers market, refreshments, gift baskets to raffle.",
+        "event_url": "",
+        "image_url": "images/brookdale-desert-ridge-alz-walk-2026-12-17.jpg",
+        "has_image": true,
+        "contact": "",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.261607,
+          33.605598
+        ]
+      },
+      "properties": {
+        "id": "e013",
+        "lat": 33.605598,
+        "lon": -112.261607,
+        "name": "Cogir Peoria Palliative Care Talk",
+        "category": "Networking",
+        "recurring": false,
+        "rsvp": false,
+        "date": "2026-12-17",
+        "date_label": "Thu, Dec 17",
+        "start_time": "2:30 PM",
+        "end_time": "3:30 PM",
+        "venue": "Cogir of Peoria Memory Care",
+        "address": "13391 N 94th Dr",
+        "city": "Peoria",
+        "description": "Palliative Care at Home: learn what palliative care is, how it can support families at home, and when to start the conversation. Guest speaker Erin Bond, DNP, FNP, ACHPN (Mulberry Health). Sponsored by Hospice of the West.",
+        "event_url": "",
+        "image_url": "images/cogir-peoria-palliative-care-2026-12-17.jpg",
+        "has_image": true,
+        "contact": "",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -112.039285,
           33.53072
         ]
       },
       "properties": {
-        "id": "e008",
+        "id": "e014",
         "lat": 33.53072,
         "lon": -112.039285,
         "name": "SHCSAZ Ugly Sweater Party",
@@ -263,6 +461,171 @@
         "contact": "",
         "weekday": "Thursday",
         "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.922271,
+          33.581608
+        ]
+      },
+      "properties": {
+        "id": "e015",
+        "lat": 33.581608,
+        "lon": -111.922271,
+        "name": "Acoya Shea Home for the Holidays",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": false,
+        "date": "2026-12-17",
+        "date_label": "Thu, Dec 17",
+        "start_time": "3:30 PM",
+        "end_time": "5:00 PM",
+        "venue": "Acoya Shea by Cogir",
+        "address": "7373 E Shea Blvd",
+        "city": "Scottsdale",
+        "description": "Acoya Shea's Home for the Holidays: a special holiday gathering at the community.",
+        "event_url": "",
+        "image_url": "images/acoya-shea-home-for-holidays-2026-12-17.jpg",
+        "has_image": true,
+        "contact": "",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.697095,
+          33.409132
+        ]
+      },
+      "properties": {
+        "id": "e016",
+        "lat": 33.409132,
+        "lon": -111.697095,
+        "name": "Inspirations Mesa Sleigh Girls Party",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-17",
+        "date_label": "Thu, Dec 17",
+        "start_time": "5:00 PM",
+        "end_time": "",
+        "venue": "Inspirations of Mesa (Grace Management)",
+        "address": "6220 E Broadway Rd",
+        "city": "Mesa",
+        "description": "Sleigh Girls Christmas Party, a girls night in: fun games, make your own body butter, food and cocktails, raffle prizes. Wear your best pink and red pajamas. RSVP by Dec 14, bring business cards.",
+        "event_url": "",
+        "image_url": "images/inspirations-mesa-sleigh-girls-2026-12-17.jpg",
+        "has_image": true,
+        "contact": "480-985-8900",
+        "weekday": "Thursday",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.69023,
+          33.43832
+        ]
+      },
+      "properties": {
+        "id": "e017",
+        "lat": 33.43832,
+        "lon": -111.69023,
+        "name": "Acoya Mesa Welcome to the Jungle",
+        "category": "Networking",
+        "recurring": true,
+        "rsvp": false,
+        "date": "2026-12-18",
+        "date_label": "Fri, Dec 18",
+        "start_time": "9:00 AM",
+        "end_time": "10:30 AM",
+        "venue": "Acoya Mesa by Cogir",
+        "address": "6502 E Brown Rd",
+        "city": "Mesa",
+        "description": "3rd Friday Welcome to the Jungle networking breakfast hosted at the community (Facebook event by Nancy Winters); IL / AL / memory care community.",
+        "event_url": "https://www.facebook.com/share/1DqzvnhEYk",
+        "image_url": "images/acoya-mesa-welcome-to-the-jungle-2026-12-18.jpg",
+        "has_image": true,
+        "contact": "",
+        "weekday": "Friday",
+        "color": "#9333EA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.718445,
+          33.34597
+        ]
+      },
+      "properties": {
+        "id": "e018",
+        "lat": 33.34597,
+        "lon": -111.718445,
+        "name": "Cogir Morrison Ranch Home for the Holidays",
+        "category": "Misc",
+        "recurring": false,
+        "rsvp": true,
+        "date": "2026-12-18",
+        "date_label": "Fri, Dec 18",
+        "start_time": "3:00 PM",
+        "end_time": "4:00 PM",
+        "venue": "Cogir of Morrison Ranch Senior Living",
+        "address": "3333 E Morrison Ranch Pkwy",
+        "city": "Gilbert",
+        "description": "Home for the Holidays: a special holiday gathering at the community. RSVP by Wed Dec 16.",
+        "event_url": "",
+        "image_url": "images/cogir-morrison-ranch-home-for-holidays-2026-12-18.jpg",
+        "has_image": true,
+        "contact": "(480) 771-1372 / ContactMorrisonRanch@CogirUSA.com",
+        "weekday": "Friday",
+        "color": "#9333EA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.922493,
+          33.579119
+        ]
+      },
+      "properties": {
+        "id": "e019",
+        "lat": 33.579119,
+        "lon": -111.922493,
+        "name": "Sunrise Scottsdale Cocktails & Connections",
+        "category": "Networking",
+        "recurring": true,
+        "rsvp": true,
+        "date": "2026-12-18",
+        "date_label": "Fri, Dec 18",
+        "start_time": "3:30 PM",
+        "end_time": "5:00 PM",
+        "venue": "Sunrise of Scottsdale",
+        "address": "7370 E Gold Dust Ave",
+        "city": "Scottsdale",
+        "description": "Cocktails & Connections at Sunrise of Scottsdale (IL / AL / memory care). RSVP 480-609-5115.",
+        "event_url": "",
+        "image_url": "",
+        "has_image": false,
+        "contact": "480-609-5115",
+        "weekday": "Friday",
+        "color": "#9333EA"
       }
     }
   ]

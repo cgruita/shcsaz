@@ -1,18 +1,60 @@
 # Next week AL events
 
-Week of Mon Dec 14 – Sat Dec 19, 2026.
-Source: SHCSAZ Facebook events read (no Nancy Winters email or group post this week; see nancy-post.txt) + public SHCSAZ listings (AllEvents / Meetup / Spotlight). Flyers win over text. Map: data/weeks/2026-12-14.csv, version 2026-12-15-1. 8 events on map. Previews: 12.14.2026/preview-2026-12-14(.png|@2x.png).
+Week of Mon Dec 14 – Sat Dec 19, 2026 ("Week December 14–19").
+Source: Nancy Winters weekly email ("Welcome to Week 3 of December Connecting and Growing your Business! Let's Go!", sent to chris@lightonhomes.com Dec 15 8:31am, forwarded by Cristian to cgruita Dec 15 8:37am) + 34 attachments + SHCSAZ Facebook events read (flyers/ from this morning). Flyers win over text. Map: data/weeks/2026-12-14.csv, version 2026-12-15-2. 19 events on map. Previews + flyers: 12.14.2026/.
 
-| id | Date | Time | Event | Host | Address | Source | include |
-|---|---|---|---|---|---|---|---|
-| e001 | Tue Dec 15 | 9am–1pm | Open House | Sonoran Oasis Senior Living | Scottsdale (no street address; pinned to Scottsdale center) | FB 1530251915836649; saved "flyer" file is an SHCSAZ ad, so no flyer image; contact SonoranOasisSL@gmail.com | yes |
-| e002 | Tue Dec 15 | 10am–2pm | National Cupcake Day Tours | Desert Winds Assisted Living and Memory Care | 20545 N Lake Pleasant Rd, Peoria | FB 1022958340850441 + flyer; Eileen Carter 623-322-0600 | yes |
-| e003 | Tue Dec 15 | 4–6pm | Casino Lights & Winter Nights | Ridges at Peoria Senior Living (Garden Ridge) | 18170 N 91st Ave, Peoria 85382 | FB 1616670463012209 + flyer; RSVP 623-974-5848 | yes |
-| e004 | Tue Dec 15 | 4–6pm | Tour a Cottage: New Memory Care Cottage | Paradise Valley Senior Living | 16621 N 38th St, Phoenix (flyer shows 85032) | FB 4203614386598018 + flyer; (602) 346-9798 | yes |
-| e005 | Wed Dec 16 | 11:30am–1pm | West Valley Spotlight luncheon | Arbor Ridge | 9257 W Union Hills Dr, Peoria | Meetup 317015180 / Spotlight events page; RSVP 623-974-5848; no flyer saved | yes |
-| e006 | Wed Dec 16 | 5–8pm | Holiday Open House Networking Party | Reloaded & Redefined | 6357 W Quail Ave, Glendale 85308 | FB 1695044465741705 + flyer; RSVP by Dec 1, 623-695-4489 | yes (borderline: wellness/home-organization and senior-transition concierge, not an AL home) |
-| e007 | Thu Dec 17 | 9am–5pm | Angel Tree last drop-off day | Silver Birch of Avondale | 295 E Van Buren St, Avondale 85323 | FB 1457829606323859 + flyer | yes |
-| e008 | Thu Dec 17 | 3–7pm | SHCSAZ 11th Annual Ugly Sweater Party | SHCSAZ at Holy Trinity Greek Orthodox Church (James A. Speros Community Center) | 1973 E Maryland Ave, Phoenix 85016 | FB 873006852536159 + flyer | yes |
+| id | Date | Time | Event | Host | Address | Source | Status | New? |
+|---|---|---|---|---|---|---|---|---|
+| e001 | Tue Dec 15 | 9am–1pm | Open House | Sonoran Oasis Senior Living | Scottsdale (no street address; pinned to Scottsdale center) | SHCSAZ FB 1530251915836649; saved "flyer" is an SHCSAZ ad; contact SonoranOasisSL@gmail.com | upcoming | |
+| e002 | Tue Dec 15 | 10am–2pm | National Cupcake Day Tours | Desert Winds AL & Memory Care | 20545 N Lake Pleasant Rd, Peoria | SHCSAZ FB 1022958340850441 + flyer; 623-322-0600 | upcoming | |
+| e003 | Tue Dec 15 | 11:30am–1pm | Understanding Wills, POA & Estate Essentials | Park Terrace Senior Living by Cogir (presenter Nancy Winters / LegalShield) | 2577 W Greenway Rd, Phoenix | email + flyer image037; RSVP by Dec 14 | upcoming | NEW |
+| e004 | Tue Dec 15 | 2–4pm | Home for the Holidays Open House | Cadence Living Chandler by Cogir | 100 W Queen Creek Rd, Chandler 85248 | email + flyer image038 (tours 2–3pm, event 2–4pm); RSVP by Dec 10 | upcoming | NEW |
+| e005 | Tue Dec 15 | 4–6pm | Casino Lights & Winter Nights | Ridges at Peoria Senior Living (Garden Ridge) | 18170 N 91st Ave, Peoria 85382 | SHCSAZ FB 1616670463012209 + flyer (4–6pm beats Nancy's text 4–5pm); RSVP 623-974-5848 | upcoming | |
+| e006 | Tue Dec 15 | 4–6pm | Tour a Cottage: new memory care cottage | Paradise Valley Senior Living | 16621 N 38th St, Phoenix 85032 | SHCSAZ FB 4203614386598018 + flyer image039 | upcoming | |
+| e007 | Wed Dec 16 | 11:30am–1pm | West Valley Spotlight luncheon | Arbor Ridge | 9257 W Union Hills Dr, Peoria 85382 | email + Meetup 317015180; RSVP 623-974-5848 | upcoming | |
+| e008 | Wed Dec 16 | 3:30–5pm | Scottsdale HSP mixer | Revel McDowell Mountain (IL community) | 8890 E Legacy Blvd, Scottsdale 85255 | email only, no flyer; register charlie.clifford@aol.com | upcoming | NEW (borderline: HSP at an IL-only community) |
+| e009 | Wed Dec 16 | 4–6pm | Nutcracker Holiday Celebration | Sunrise of North Scottsdale | 13850 N Frank Lloyd Wright Blvd, Scottsdale 85260 | email + flyer image040; RSVP 480-945-3600 (flyer) vs 480-439-3535 (text) | upcoming | NEW |
+| e010 | Wed Dec 16 | 5–8pm | Holiday Open House Networking Party | Reloaded & Redefined | 6357 W Quail Ave, Glendale 85308 | email + flyer image002 (higher-res copy from email replaces the FB copy); 623-695-4489 | upcoming | PENDING Cristian's word |
+| e011 | Thu Dec 17 | 9am–5pm | Angel Tree last drop-off day | Silver Birch of Avondale | 295 E Van Buren St, Avondale 85323 | SHCSAZ FB 1457829606323859 + flyer | upcoming | |
+| e012 | Thu Dec 17 | 11am–2pm | Alzheimer's Walk fundraiser | Brookdale Desert Ridge | 4050 E Bluefield Ave, Phoenix 85032 | email + flyer image006 | upcoming | NEW |
+| e013 | Thu Dec 17 | 2:30–3:30pm | Palliative Care at Home guest speaker | Cogir of Peoria Memory Care | 13391 N 94th Dr, Peoria | email + flyer image008 | upcoming | NEW |
+| e014 | Thu Dec 17 | 3–7pm | SHCSAZ 11th Annual Ugly Sweater Party | SHCSAZ at Holy Trinity Greek Orthodox Church | 1973 E Maryland Ave, Phoenix 85016 | email + flyer image013 | upcoming | |
+| e015 | Thu Dec 17 | 3:30–5pm | Home for the Holidays | Acoya Shea by Cogir | 7373 E Shea Blvd, Scottsdale 85253 | email + flyer image011 | upcoming | NEW |
+| e016 | Thu Dec 17 | 5pm | Sleigh Girls Christmas Party | Inspirations of Mesa (Grace Management) | 6220 E Broadway Rd, Mesa 85206 | email + flyer image016; RSVP by Dec 14, 480-985-8900 | upcoming | NEW |
+| e017 | Fri Dec 18 | 9–10:30am | 3rd Friday Welcome to the Jungle | Acoya Mesa by Cogir | 6502 E Brown Rd, Mesa 85205 | email + FB screenshot image022; kept in Sep/Oct/Nov weeks | upcoming | NEW |
+| e018 | Fri Dec 18 | 3–4pm | Home for the Holidays | Cogir of Morrison Ranch | 3333 E Morrison Ranch Pkwy, Gilbert 85296 | email + flyer image023; RSVP by Dec 16 | upcoming | NEW |
+| e019 | Fri Dec 18 | 3:30–5pm | Cocktails & Connections | Sunrise of Scottsdale | 7370 E Gold Dust Ave, Scottsdale | email only, no flyer; RSVP 480-609-5115 | upcoming | NEW |
+
+As of Tue Dec 15, 8:37am Phoenix, none of the mapped events has started yet (first is 9am Tue). Monday Dec 14 is past, but Monday events are skipped anyway.
+
+## Skipped from Nancy's email
+- Mon Dec 14, 8–10am — Legislative Breakfast, West Valley Regional Chamber, Estrella Mountain CC — chamber + Monday. image035.
+- Mon Dec 14, 10am — Surviving Grief During the Holidays, Cogir of Gilbert — Monday. image027.
+- Mon Dec 14, 3:30–4:30pm — Ribbon Cutting, Ignite Adventure Park, Mesa — not AL + Monday.
+- Tue Dec 15, 7:30am — ProREAL Business Networking, Nouvelle Lighting Mesa — general business networking. image028.
+- Tue Dec 15, 8:30–10am — Brew & Learn, Bosa Donuts Scottsdale — coffee/donut mixer. image036.
+- Tue Dec 15, 9–10:30am — Marcie's Marketing Brew, Mesa — coffee mixer. image001.
+- Tue Dec 15, 11:30am–1pm — Chandler 101 Referral lunch, The Park at Copper Creek — 101 Referral. image015.
+- Tue Dec 15, 6:30pm — 101 Referral Zoom — 101 + Zoom.
+- Tue Dec 15, 7:30pm — Homebuyer webinar — webinar. image010.
+- Wed Dec 16, 9–10am — Empower coffee mixer, Rudy's BBQ Gilbert — coffee mixer. image012.
+- Wed Dec 16, 11:30am–1pm — Tempe 101 Referral lunch, Times Media Group — 101 Referral.
+- Wed Dec 16, 6–9pm — Wicked Awesome Happy Hour bar crawl, Scottsdale — bar. image003.
+- Thu Dec 17, 7:30–8:45am — CBA breakfast, American Legion Chandler — business alliance. image019.
+- Thu Dec 17, 9–10:30am — Coffee & Connections, Paris Baguette Scottsdale — coffee mixer. image004.
+- Thu Dec 17, 11am–1pm — AZ MediQuip Goodyear networking — vendor showroom. image005.
+- Thu Dec 17, 11:30am–1pm — 101 Referral lunch, Mimi's Café Desert Ridge — 101 Referral.
+- Thu Dec 17, 11:30am–1pm — Everything East Mesa lunch group, The Hub — general networking. image017.
+- Thu Dec 17, 12–4pm — Holiday Helpers Community Fair, Apache Wells Country Club — vendor fair. image007.
+- Thu Dec 17, 3–5pm — Overture Holiday Stroll, 15024 N 90th St, Scottsdale — 55+ active adult (IL-only). image009.
+- Thu Dec 17, 5–7pm — Holiday Casino Royale, Aspendale Scottsdale — 55+ community (IL). image014.
+- Thu Dec 17, 5–6:30pm — Apache Junction Chamber networking mixer, Fellowship Square Mesa — chamber. image018.
+- Thu Dec 17, 7:30–10pm — Rockin Rob karaoke, Pacino's Mesa — Rockin Rob.
+- Fri Dec 18, 8:30–10am — Council on Aging Holiday & White Elephant Meeting, Benevilla Surprise — adult day/nonprofit, not AL. image020/021.
+- Fri Dec 18, 4–7pm — Crossroads Care Homes Christmas Party, Tucson — outside Phoenix area. image025.
+- Fri Dec 18, 5–9pm — Jingle & Mingle Holiday Pop-Up Market, 1st Care Med Spa Mesa — med spa / market. image024.
+- Not an event: image026 (LegalShield/IDShield logos).
 
 ## Notes
-- e001: Mapbox matched "Scottsdale, Scottsdale, AZ" to South Scottsdale Ave in Chicago. The local geocode cache entry was set to Scottsdale city center (33.4968, -111.9262). The cache is not committed.
+- e001: still no street address; local geocode cache maps "Scottsdale, Scottsdale" to Scottsdale center (cache not committed).
+- Reloaded & Redefined is a wellness / home-organization and senior-transition concierge business, not an AL home. Kept, pending Cristian.
