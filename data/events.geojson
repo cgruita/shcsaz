@@ -6,30 +6,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.69023,
-          33.43832
+          -111.92618,
+          33.496821
         ]
       },
       "properties": {
         "id": "e001",
-        "lat": 33.43832,
-        "lon": -111.69023,
-        "name": "Spotlight East Valley",
-        "category": "Networking",
+        "lat": 33.496821,
+        "lon": -111.92618,
+        "name": "Sonoran Oasis Open House",
+        "category": "Open House",
         "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-08",
-        "date_label": "Tue, Dec 08",
+        "rsvp": false,
+        "date": "2026-12-15",
+        "date_label": "Tue, Dec 15",
         "start_time": "9:00 AM",
-        "end_time": "10:30 AM",
-        "venue": "Acoya Mesa by Cogir",
-        "address": "6502 E Brown Rd",
-        "city": "Mesa",
-        "description": "December East Valley Spotlight event (breakfast) hosted by Acoya Mesa; IL / AL / memory care community. RSVP to the community.",
-        "event_url": "",
-        "image_url": "images/spotlight-acoya-mesa-2026-12-08.jpg",
-        "has_image": true,
-        "contact": "480-275-8300",
+        "end_time": "1:00 PM",
+        "venue": "Sonoran Oasis Senior Living",
+        "address": "Scottsdale",
+        "city": "Scottsdale",
+        "description": "Open house at Sonoran Oasis Senior Living, Scottsdale. Street address not on the flyer; pin is placed at the center of Scottsdale.",
+        "event_url": "https://www.facebook.com/events/1530251915836649",
+        "image_url": "",
+        "has_image": false,
+        "contact": "SonoranOasisSL@gmail.com",
         "weekday": "Tuesday",
         "color": "#DC2626"
       }
@@ -39,30 +39,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.245051,
-          33.640975
+          -112.279128,
+          33.670273
         ]
       },
       "properties": {
         "id": "e002",
-        "lat": 33.640975,
-        "lon": -112.245051,
-        "name": "Sun City Sings Performance",
-        "category": "Misc",
+        "lat": 33.670273,
+        "lon": -112.279128,
+        "name": "Desert Winds Cupcake Day Tours",
+        "category": "Open House",
         "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-08",
-        "date_label": "Tue, Dec 08",
-        "start_time": "2:00 PM",
-        "end_time": "3:00 PM",
-        "venue": "The Montecito Senior Living by Cogir",
-        "address": "17271 N 87th Ave",
+        "rsvp": false,
+        "date": "2026-12-15",
+        "date_label": "Tue, Dec 15",
+        "start_time": "10:00 AM",
+        "end_time": "2:00 PM",
+        "venue": "Desert Winds Assisted Living and Memory Care",
+        "address": "20545 N Lake Pleasant Rd",
         "city": "Peoria",
-        "description": "Sun City Sings performance in the Dining Room: a musical afternoon of familiar favorites and holiday cheer. RSVP by Mon Dec 7.",
-        "event_url": "https://www.facebook.com/events/1184473724246739/",
-        "image_url": "images/montecito-sun-city-sings-2026-12-08.jpg",
+        "description": "National Cupcake Day tours: stop in for a tour and go home with a yummy treat.",
+        "event_url": "https://www.facebook.com/events/1022958340850441",
+        "image_url": "images/desert-winds-peoria-2026-12-15.jpg",
         "has_image": true,
-        "contact": "(623) 294-4097 / ContactMontecito@cadencesl.com",
+        "contact": "623-322-0600",
         "weekday": "Tuesday",
         "color": "#DC2626"
       }
@@ -72,32 +72,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.271992,
-          33.703077
+          -112.256587,
+          33.6494
         ]
       },
       "properties": {
         "id": "e003",
-        "lat": 33.703077,
-        "lon": -112.271992,
-        "name": "Lake Pleasant Grand Opening",
-        "category": "Open House",
+        "lat": 33.6494,
+        "lon": -112.256587,
+        "name": "Ridges Casino Lights",
+        "category": "Networking",
         "recurring": false,
-        "rsvp": false,
-        "date": "2026-12-09",
-        "date_label": "Wed, Dec 09",
-        "start_time": "11:00 AM",
-        "end_time": "5:00 PM",
-        "venue": "Lake Pleasant Senior Living",
-        "address": "9845 W Calle Lejos",
+        "rsvp": true,
+        "date": "2026-12-15",
+        "date_label": "Tue, Dec 15",
+        "start_time": "4:00 PM",
+        "end_time": "6:00 PM",
+        "venue": "Ridges at Peoria Senior Living (Garden Ridge)",
+        "address": "18170 N 91st Ave",
         "city": "Peoria",
-        "description": "Grand opening of Lake Pleasant Senior Living, luxury assisted living and memory care: tour the home and celebrate with us.",
-        "event_url": "",
-        "image_url": "images/lake-pleasant-peoria-2026-12-09.jpg",
+        "description": "Casino Lights & Winter Nights holiday casino party in Garden Ridge: live holiday carolers, casino-style card tables, prizes, hors d'oeuvres, specialty cocktails and tours. IL / AL / memory care / respite campus.",
+        "event_url": "https://www.facebook.com/events/1616670463012209",
+        "image_url": "images/ridges-at-peoria-2026-12-15.jpg",
         "has_image": true,
-        "contact": "623-384-0066 / lakepleasantsl@gmail.com",
-        "weekday": "Wednesday",
-        "color": "#2563EB"
+        "contact": "623-974-5848",
+        "weekday": "Tuesday",
+        "color": "#DC2626"
       }
     },
     {
@@ -105,32 +105,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.257615,
-          33.654485
+          -111.999767,
+          33.637695
         ]
       },
       "properties": {
         "id": "e004",
-        "lat": 33.654485,
-        "lon": -112.257615,
-        "name": "Brookdale Holiday Celebration",
-        "category": "Misc",
+        "lat": 33.637695,
+        "lon": -111.999767,
+        "name": "Paradise Valley Cottage Tour",
+        "category": "Open House",
         "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-09",
-        "date_label": "Wed, Dec 09",
-        "start_time": "1:30 PM",
-        "end_time": "3:30 PM",
-        "venue": "Brookdale Union Hills",
-        "address": "9296 W Union Hills Dr",
-        "city": "Peoria",
-        "description": "Celebrate the Holidays at Brookdale Union Hills (Alzheimer's & dementia care): desserts, festive beverages and seasonal music. Complimentary admission. RSVP by Mon Dec 7.",
-        "event_url": "https://www.facebook.com/events/1459176515644644/",
-        "image_url": "images/brookdale-union-hills-2026-12-09.jpg",
+        "rsvp": false,
+        "date": "2026-12-15",
+        "date_label": "Tue, Dec 15",
+        "start_time": "4:00 PM",
+        "end_time": "6:00 PM",
+        "venue": "Paradise Valley Senior Living",
+        "address": "16621 N 38th St",
+        "city": "Phoenix",
+        "description": "Tour a Cottage: tour the new memory care cottage at Paradise Valley Senior Living.",
+        "event_url": "https://www.facebook.com/events/4203614386598018",
+        "image_url": "images/paradise-valley-senior-living-2026-12-15.jpg",
         "has_image": true,
-        "contact": "(623) 362-2700",
-        "weekday": "Wednesday",
-        "color": "#2563EB"
+        "contact": "(602) 346-9798",
+        "weekday": "Tuesday",
+        "color": "#DC2626"
       }
     },
     {
@@ -138,30 +138,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.8787,
-          33.29228
+          -112.258455,
+          33.65155
         ]
       },
       "properties": {
         "id": "e005",
-        "lat": 33.29228,
-        "lon": -111.8787,
-        "name": "HSP East Valley Social",
+        "lat": 33.65155,
+        "lon": -112.258455,
+        "name": "West Valley Spotlight Luncheon",
         "category": "Networking",
-        "recurring": true,
+        "recurring": false,
         "rsvp": true,
-        "date": "2026-12-09",
-        "date_label": "Wed, Dec 09",
-        "start_time": "3:30 PM",
-        "end_time": "5:00 PM",
-        "venue": "The Park at Copper Creek",
-        "address": "901 S 94th St",
-        "city": "Chandler",
-        "description": "HSP East Valley December social at The Park at Copper Creek; bring a door prize; RSVP limited to 60. RSVP hspeastvalley@gmail.com.",
-        "event_url": "https://www.facebook.com/events/1127907266508667/",
-        "image_url": "images/hsp-east-valley-copper-creek-2026-12-09.jpg",
-        "has_image": true,
-        "contact": "hspeastvalley@gmail.com",
+        "date": "2026-12-16",
+        "date_label": "Wed, Dec 16",
+        "start_time": "11:30 AM",
+        "end_time": "1:00 PM",
+        "venue": "Arbor Ridge",
+        "address": "9257 W Union Hills Dr",
+        "city": "Peoria",
+        "description": "December West Valley Spotlight luncheon, inside dining, hosted by Arbor Ridge (assisted living). RSVP required.",
+        "event_url": "https://www.meetup.com/senior-healthcare-professionals/events/317015180/",
+        "image_url": "",
+        "has_image": false,
+        "contact": "623-974-5848",
         "weekday": "Wednesday",
         "color": "#2563EB"
       }
@@ -171,30 +171,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.245051,
-          33.640975
+          -112.196767,
+          33.67877
         ]
       },
       "properties": {
         "id": "e006",
-        "lat": 33.640975,
-        "lon": -112.245051,
-        "name": "Montecito Hanukkah Celebration",
-        "category": "Misc",
+        "lat": 33.67877,
+        "lon": -112.196767,
+        "name": "Reloaded & Redefined Holiday Open House",
+        "category": "Networking",
         "recurring": false,
         "rsvp": true,
-        "date": "2026-12-09",
-        "date_label": "Wed, Dec 09",
+        "date": "2026-12-16",
+        "date_label": "Wed, Dec 16",
         "start_time": "5:00 PM",
-        "end_time": "6:00 PM",
-        "venue": "The Montecito Senior Living by Cogir",
-        "address": "17271 N 87th Ave",
-        "city": "Peoria",
-        "description": "Hanukkah Celebration at The Montecito: an evening of tradition, warmth and holiday joy in the Caf\u00e9. RSVP by Tue Dec 8.",
-        "event_url": "https://www.facebook.com/events/1841488387191054/",
-        "image_url": "images/montecito-hanukkah-2026-12-09.jpg",
+        "end_time": "8:00 PM",
+        "venue": "Reloaded & Redefined",
+        "address": "6357 W Quail Ave",
+        "city": "Glendale",
+        "description": "Holiday Open House Networking Party with dinner and drinks. Please RSVP by Dec 1.",
+        "event_url": "https://www.facebook.com/events/1695044465741705",
+        "image_url": "images/reloaded-redefined-glendale-2026-12-16.jpg",
         "has_image": true,
-        "contact": "(623) 294-4097 / ContactMontecito@cadencesl.com",
+        "contact": "623-695-4489 / reloadedandredefined.com",
         "weekday": "Wednesday",
         "color": "#2563EB"
       }
@@ -204,30 +204,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.861715,
-          33.610881
+          -112.346934,
+          33.449433
         ]
       },
       "properties": {
         "id": "e007",
-        "lat": 33.610881,
-        "lon": -111.861715,
-        "name": "Spotlight Scottsdale/PHX",
-        "category": "Networking",
+        "lat": 33.449433,
+        "lon": -112.346934,
+        "name": "Silver Birch Angel Tree",
+        "category": "Misc",
         "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-10",
-        "date_label": "Thu, Dec 10",
-        "start_time": "11:30 AM",
-        "end_time": "1:00 PM",
-        "venue": "Sunrise of North Scottsdale",
-        "address": "13850 N Frank Lloyd Wright Blvd",
-        "city": "Scottsdale",
-        "description": "December Scottsdale / Phoenix Spotlight luncheon, outside patio, hosted by Sunrise of North Scottsdale (AL / memory care). RSVP by Dec 8.",
-        "event_url": "",
-        "image_url": "images/spotlight-sunrise-scottsdale-2026-12-10.jpg",
+        "rsvp": false,
+        "date": "2026-12-17",
+        "date_label": "Thu, Dec 17",
+        "start_time": "9:00 AM",
+        "end_time": "5:00 PM",
+        "venue": "Silver Birch of Avondale",
+        "address": "295 E Van Buren St",
+        "city": "Avondale",
+        "description": "Angel Tree last drop-off day: bring a gift for residents (shampoo, razors, blankets, slippers, socks, lotion; sizes small to 3XL).",
+        "event_url": "https://www.facebook.com/events/1457829606323859",
+        "image_url": "images/silver-birch-avondale-2026-12-17.jpg",
         "has_image": true,
-        "contact": "480-945-3600",
+        "contact": "",
         "weekday": "Thursday",
         "color": "#16A34A"
       }
@@ -237,131 +237,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.922968,
-          33.644281
+          -112.039285,
+          33.53072
         ]
       },
       "properties": {
         "id": "e008",
-        "lat": 33.644281,
-        "lon": -111.922968,
-        "name": "Maravilla Thirsty Thursdays",
+        "lat": 33.53072,
+        "lon": -112.039285,
+        "name": "SHCSAZ Ugly Sweater Party",
         "category": "Networking",
-        "recurring": true,
-        "rsvp": true,
-        "date": "2026-12-10",
-        "date_label": "Thu, Dec 10",
+        "recurring": false,
+        "rsvp": false,
+        "date": "2026-12-17",
+        "date_label": "Thu, Dec 17",
         "start_time": "3:00 PM",
-        "end_time": "5:00 PM",
-        "venue": "Maravilla Scottsdale",
-        "address": "7325 E Princess Blvd",
-        "city": "Scottsdale",
-        "description": "Thirsty Thursdays referral partner happy hour in the Clubhouse: refreshing drinks and appetizers, professional networking (AL / memory care community).",
-        "event_url": "",
-        "image_url": "images/maravilla-scottsdale-2026-12-10.jpg",
-        "has_image": true,
-        "contact": "480-360-5279",
-        "weekday": "Thursday",
-        "color": "#16A34A"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.790667,
-          33.339525
-        ]
-      },
-      "properties": {
-        "id": "e009",
-        "lat": 33.339525,
-        "lon": -111.790667,
-        "name": "Cogir Gilbert Happy Hour",
-        "category": "Networking",
-        "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-10",
-        "date_label": "Thu, Dec 10",
-        "start_time": "3:30 PM",
-        "end_time": "5:30 PM",
-        "venue": "Cogir of Gilbert",
-        "address": "580 S Gilbert Rd",
-        "city": "Gilbert",
-        "description": "Help Our Furry Friends in Need happy hour & donation drive; bring a donation for a shelter. RSVP by Tue Dec 8.",
-        "event_url": "",
-        "image_url": "images/cogir-gilbert-2026-12-10.jpg",
-        "has_image": true,
-        "contact": "480-632-9400 / contactgilbert@cogirusa.com",
-        "weekday": "Thursday",
-        "color": "#16A34A"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.115546,
-          33.623719
-        ]
-      },
-      "properties": {
-        "id": "e010",
-        "lat": 33.623719,
-        "lon": -112.115546,
-        "name": "Arizona Senior Advisors Party",
-        "category": "Misc",
-        "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-11",
-        "date_label": "Fri, Dec 11",
-        "start_time": "4:30 PM",
-        "end_time": "8:30 PM",
-        "venue": "Park Terrace Senior Living",
-        "address": "2577 W Greenway Rd",
-        "city": "Phoenix",
-        "description": "2026 Arizona Senior Advisors Christmas Party at Park Terrace Senior Living. Secret Santa gift exchange (bring a gift of no more than $40). RSVP requested by Dec 7. Info: arizonasenioradvisors.org",
-        "event_url": "https://www.facebook.com/events/1153445493777426/",
-        "image_url": "images/arizona-senior-advisors-park-terrace-2026-12-11.jpg",
-        "has_image": true,
-        "contact": "arizonasenioradvisors.org",
-        "weekday": "Friday",
-        "color": "#9333EA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.700629,
-          33.413424
-        ]
-      },
-      "properties": {
-        "id": "e011",
-        "lat": 33.413424,
-        "lon": -111.700629,
-        "name": "Lavender Lane Family Night",
-        "category": "Misc",
-        "recurring": false,
-        "rsvp": true,
-        "date": "2026-12-11",
-        "date_label": "Fri, Dec 11",
-        "start_time": "5:00 PM",
         "end_time": "7:00 PM",
-        "venue": "Lavender Lane Senior Living",
-        "address": "6033 E Arbor Ave",
-        "city": "Mesa",
-        "description": "Holiday Family Night at Lavender Lane: holiday songs, Christmas carolers and festive snacks for residents, families, employees and partners.",
-        "event_url": "https://www.facebook.com/events/1842483793743075/",
-        "image_url": "images/lavender-lane-mesa-2026-12-11.jpg",
+        "venue": "Holy Trinity Greek Orthodox Church (James A. Speros Community Center)",
+        "address": "1973 E Maryland Ave",
+        "city": "Phoenix",
+        "description": "SHCSAZ 11th Annual Ugly Sweater Party: food, drinks, dessert, music and fun. Dress up in your ugliest sweater. SHCSAZ group event.",
+        "event_url": "https://www.facebook.com/events/873006852536159",
+        "image_url": "images/shcsaz-ugly-sweater-phoenix-2026-12-17.jpg",
         "has_image": true,
-        "contact": "(480) 654-8200",
-        "weekday": "Friday",
-        "color": "#9333EA"
+        "contact": "",
+        "weekday": "Thursday",
+        "color": "#16A34A"
       }
     }
   ]
