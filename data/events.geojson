@@ -561,39 +561,6 @@
         "weekday": "Friday",
         "color": "#9333EA"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.922493,
-          33.579119
-        ]
-      },
-      "properties": {
-        "id": "e018",
-        "lat": 33.579119,
-        "lon": -111.922493,
-        "name": "Sunrise Scottsdale Cocktails & Connections",
-        "category": "Networking",
-        "recurring": true,
-        "rsvp": true,
-        "date": "2026-12-18",
-        "date_label": "Fri, Dec 18",
-        "start_time": "3:30 PM",
-        "end_time": "5:00 PM",
-        "venue": "Sunrise of Scottsdale",
-        "address": "7370 E Gold Dust Ave",
-        "city": "Scottsdale",
-        "description": "Cocktails & Connections at Sunrise of Scottsdale (IL / AL / memory care). RSVP 480-609-5115.",
-        "event_url": "",
-        "image_url": "",
-        "has_image": false,
-        "contact": "480-609-5115",
-        "weekday": "Friday",
-        "color": "#9333EA"
-      }
     }
   ]
 }
